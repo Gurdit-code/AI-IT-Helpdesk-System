@@ -1,0 +1,116 @@
+{% extends "ticket/base.html" %}
+
+{% block title %}Ticket #{{ ticket.id }}{% endblock %}
+
+{% block content %}
+
+<div class="topbar">
+
+    <div>
+        <h1>Ticket #{{ ticket.id }}</h1>
+        <p style="color:#6b7280;">
+            Ticket details and AI classification
+        </p>
+    </div>
+
+    <a href="{% url 'dashboard' %}" class="button">
+        ← Back
+    </a>
+
+</div>
+
+
+<div class="form-card">
+
+    <h2>{{ ticket.title }}</h2>
+
+
+    <div class="form-group">
+        <label>Description</label>
+
+        <p style="line-height:1.7;">
+            {{ ticket.description }}
+        </p>
+    </div>
+
+
+    <div class="form-group">
+        <label>AI Category</label>
+
+        <span class="badge open">
+            {{ ticket.category }}
+        </span>
+    </div>
+
+
+    <div class="form-group">
+        <label>AI Priority</label>
+
+        <span class="badge {{ ticket.priority|lower }}">
+            {{ ticket.priority }}
+        </span>
+    </div>
+
+
+    <form
+        method="POST"
+        action="{% url 'update_ticket' ticket.id %}"
+    >
+
+        {% csrf_token %}
+
+
+        <div class="form-group">
+
+            <label>Status</label>
+
+            <select name="status">
+
+                <option value="Open"
+                    {% if ticket.status == "Open" %}selected{% endif %}>
+                    Open
+                </option>
+
+                <option value="In Progress"
+                    {% if ticket.status == "In Progress" %}selected{% endif %}>
+                    In Progress
+                </option>
+
+                <option value="Resolved"
+                    {% if ticket.status == "Resolved" %}selected{% endif %}>
+                    Resolved
+                </option>
+
+                <option value="Closed"
+                    {% if ticket.status == "Closed" %}selected{% endif %}>
+                    Closed
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label>Technician</label>
+
+            <input
+                type="text"
+                name="technician"
+                value="{{ ticket.technician|default:'' }}"
+                placeholder="Enter technician name"
+            >
+
+        </div>
+
+
+        <button type="submit" class="button">
+            Update Ticket
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,72 @@
+{% extends "ticket/base.html" %}
+
+{% block title %}Create Ticket{% endblock %}
+
+{% block content %}
+
+<div class="topbar">
+    <div>
+        <h1>Create Support Ticket</h1>
+
+        <p style="color:#6b7280; margin-top:6px;">
+            Describe your problem and AI will classify it.
+        </p>
+    </div>
+</div>
+
+
+<div class="form-card">
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <div class="form-group">
+
+            <label>Ticket Title</label>
+
+            <input
+                type="text"
+                name="title"
+                placeholder="Example: Wi-Fi is not working"
+                required
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label>Problem Description</label>
+
+            <textarea
+                name="description"
+                placeholder="Explain your IT problem..."
+                required
+            ></textarea>
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label>Technician</label>
+
+            <input
+                type="text"
+                name="technician"
+                placeholder="Technician name (optional)"
+            >
+
+        </div>
+
+
+        <button type="submit" class="button">
+            Create Ticket
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}
