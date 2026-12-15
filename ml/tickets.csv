@@ -1,17 +1,501 @@
 description,category,priority
-wifi is not working,Network,High
-internet connection is slow,Network,Medium
-cannot connect to office wifi,Network,High
-router is not working,Network,Critical
-laptop screen is broken,Hardware,High
-keyboard is not working,Hardware,Medium
-mouse stopped working,Hardware,Low
-computer is overheating,Hardware,Critical
-cannot install software,Software,Medium
-application keeps crashing,Software,High
-python software is not opening,Software,Medium
-windows application has an error,Software,High
-forgot my password,Access,Low
-cannot login to my account,Access,High
-please reset my password,Access,Low
-account is locked,Access,Critical
+Urgent support needed: The business application loses unsaved work whenever it crashes It is affecting my work.,Software,High
+"Hello IT, The VPN connection is slightly slower than usual It is affecting my work.",Network,Low
+Multiple essential workstations have failed across the operations team,Hardware,Critical
+The shared sales mailbox is inaccessible during business hours It is affecting my work.,Email,High
+The wireless mouse scroll wheel is occasionally unresponsive,Hardware,Low
+"Hello IT, The office network is unavailable for an entire department Please investigate.",Network,High
+Please help: The production application crashes for every user in our department It is affecting my work.,Software,High
+Urgent support needed: The email client is repeatedly asking me to sign in I have already restarted the device.,Software,Medium
+I am experiencing this issue: The company-wide network is down and all departments have lost connectivity,Network,Critical
+Urgent support needed: A mail server outage is preventing essential business communication It is affecting my work.,Email,Critical
+Urgent support needed: The shared mailbox is not updating on my computer,Email,Medium
+I am experiencing this issue: The wireless mouse scroll wheel is occasionally unresponsive I have already restarted the device.,Hardware,Low
+"Hello IT, I cannot connect to the internal development server This started today.",Network,Medium
+Please help: The server room hardware failure has taken critical business systems offline,Hardware,Critical
+The access management service is rejecting valid employee accounts,Account & Access,High
+Please help: The network printer takes a long time to appear,Network,Low
+"Hello IT, The VPN connection is slightly slower than usual I have already restarted the device.",Network,Low
+Urgent support needed: Several users on this floor cannot access shared network folders It is affecting my work.,Network,Medium
+Urgent support needed: The company portal is displaying an error after login I have already restarted the device.,Software,Medium
+"Hello IT, I cannot send attachments larger than a few megabytes I have already restarted the device.",Email,Medium
+Please help: The VPN disconnects whenever I join a video meeting,Network,Medium
+I am experiencing this issue: The production application crashes for every user in our department It is affecting my work.,Software,High
+Please help: The office internet connection is unstable this morning Please investigate.,Network,Medium
+"Hello IT, The server room hardware failure has taken critical business systems offline I have already restarted the device.",Hardware,Critical
+The production application crashes for every user in our department This started today.,Software,High
+The main office printer used by the team has stopped working,Hardware,High
+Please help: The shared mailbox is not updating on my computer,Email,Medium
+Please add me to the approved project mailing list It is affecting my work.,Account & Access,Low
+Urgent support needed: The primary network outage has stopped business operations at every office Please investigate.,Network,Critical
+"Hello IT, The main office printer used by the team has stopped working Please investigate.",Hardware,High
+"Hello IT, The access management service is rejecting valid employee accounts It is affecting my work.",Account & Access,High
+A new employee cannot sign in to the company portal Please investigate.,Account & Access,Medium
+"Hello IT, Important customer messages are bouncing back to senders I have already restarted the device.",Email,High
+The workstation keeps shutting down and I cannot complete my work Please investigate.,Hardware,High
+Please help: The software update failed and the application will not launch Please investigate.,Software,Medium
+"Hello IT, The email client is repeatedly asking me to sign in Please investigate.",Software,Medium
+The office printer repeatedly jams when printing,Hardware,Medium
+Urgent support needed: I need help setting up an email folder rule Please investigate.,Email,Low
+Please help: The company portal is displaying an error after login,Software,Medium
+The VPN disconnects whenever I join a video meeting,Network,Medium
+"Hello IT, The billing application is unavailable and the finance team cannot process invoices This started today.",Software,High
+Urgent support needed: All computers in the control room have lost power and operations are stopped This started today.,Hardware,Critical
+Please help: Critical network infrastructure is unavailable across the organization,Network,Critical
+Urgent support needed: My work laptop will not power on before an important deadline This started today.,Hardware,High
+I am experiencing this issue: I cannot connect to the internal development server It is affecting my work.,Network,Medium
+The laptop battery drains faster than usual This started today.,Hardware,Low
+Important customer messages are bouncing back to senders,Email,High
+Urgent support needed: I cannot access the software required to complete today's customer orders Please investigate.,Software,High
+"Hello IT, My multi-factor authentication prompt is not arriving I have already restarted the device.",Account & Access,Medium
+"Hello IT, The identity service is down and company-wide access is unavailable It is affecting my work.",Account & Access,Critical
+The company-wide network is down and all departments have lost connectivity,Network,Critical
+I am experiencing this issue: Incoming emails are delayed by several minutes I have already restarted the device.,Email,Medium
+"Hello IT, Multiple essential workstations have failed across the operations team This started today.",Hardware,Critical
+I am experiencing this issue: Please add access to the team calendar,Account & Access,Low
+My multi-factor authentication prompt is not arriving,Account & Access,Medium
+Please help: The VPN connection is slightly slower than usual It is affecting my work.,Network,Low
+The monitor stand is loose and needs adjustment,Hardware,Low
+I am experiencing this issue: Incoming emails are delayed by several minutes It is affecting my work.,Email,Medium
+Please add me to the approved project mailing list This started today.,Account & Access,Low
+Please help: I cannot access the software required to complete today's customer orders This started today.,Software,High
+Please help: The office printer repeatedly jams when printing I have already restarted the device.,Hardware,Medium
+"Hello IT, The email application has an incorrect display setting",Email,Low
+Important customer messages are bouncing back to senders It is affecting my work.,Email,High
+Urgent support needed: The production application crashes for every user in our department It is affecting my work.,Software,High
+The printer tray is making a clicking noise Please investigate.,Hardware,Low
+Urgent support needed: Remote employees cannot connect to the company VPN,Network,High
+"Hello IT, The spreadsheet application toolbar looks different after an update It is affecting my work.",Software,Low
+The office printer repeatedly jams when printing I have already restarted the device.,Hardware,Medium
+Urgent support needed: I cannot access the shared team drive after a password change I have already restarted the device.,Account & Access,Medium
+The production system is unavailable and business operations are halted This started today.,Software,Critical
+Please help: The VPN disconnects whenever I join a video meeting,Network,Medium
+The company portal is displaying an error after login,Software,Medium
+The email search function is slower than usual This started today.,Email,Low
+"Hello IT, No employees can authenticate to essential company systems Please investigate.",Account & Access,Critical
+The identity service is down and company-wide access is unavailable,Account & Access,Critical
+Please help: Please add me to the approved project mailing list This started today.,Account & Access,Low
+I am experiencing this issue: The office printer repeatedly jams when printing This started today.,Hardware,Medium
+I am experiencing this issue: My multi-factor authentication prompt is not arriving Please investigate.,Account & Access,Medium
+"Hello IT, The production system is unavailable and business operations are halted This started today.",Software,Critical
+Please add an approved shared mailbox to my account,Email,Low
+Urgent support needed: Important customer messages are bouncing back to senders It is affecting my work.,Email,High
+Please help: The email application has an incorrect display setting,Email,Low
+The laptop charging port is damaged and the device cannot charge I have already restarted the device.,Hardware,High
+The Wi-Fi signal is weak in one meeting room,Network,Low
+Please help: Please update my account display name This started today.,Account & Access,Low
+I am experiencing this issue: The main office printer used by the team has stopped working I have already restarted the device.,Hardware,High
+One keyboard key is sticking while typing This started today.,Hardware,Low
+The email application keeps going offline This started today.,Email,Medium
+Urgent support needed: The shared sales mailbox is inaccessible during business hours This started today.,Email,High
+I am experiencing this issue: A desktop application needs a minor configuration change It is affecting my work.,Software,Low
+"Hello IT, The keyboard and mouse disconnect intermittently",Hardware,Medium
+I am experiencing this issue: The production system is unavailable and business operations are halted It is affecting my work.,Software,Critical
+I cannot connect to the internal development server,Network,Medium
+Please help: I cannot access the shared team drive after a password change,Account & Access,Medium
+Urgent support needed: The finance team has lost access to the system needed for payment processing Please investigate.,Account & Access,High
+"Hello IT, A new employee cannot sign in to the company portal It is affecting my work.",Account & Access,Medium
+A guest device cannot connect to the office wireless network,Network,Low
+I am experiencing this issue: The office internet connection is unstable this morning It is affecting my work.,Network,Medium
+A mail server outage is preventing essential business communication Please investigate.,Email,Critical
+I am experiencing this issue: Remote employees cannot connect to the company VPN I have already restarted the device.,Network,High
+Urgent support needed: The main office printer used by the team has stopped working,Hardware,High
+Please help: The laptop charging port is damaged and the device cannot charge It is affecting my work.,Hardware,High
+I am experiencing this issue: A critical access failure has stopped operations across all departments It is affecting my work.,Account & Access,Critical
+The laptop battery drains faster than usual It is affecting my work.,Hardware,Low
+Please help: The billing application is unavailable and the finance team cannot process invoices,Software,High
+I need access to a standard internal documentation page,Account & Access,Low
+I need access to an approved software tool I have already restarted the device.,Software,Low
+Calendar invitations are not appearing in my inbox,Email,Medium
+The customer support team cannot send or receive external emails,Email,High
+I am experiencing this issue: My account is locked after several unsuccessful login attempts Please investigate.,Account & Access,Medium
+Urgent support needed: Calendar invitations are not appearing in my inbox It is affecting my work.,Email,Medium
+I need access to a standard internal documentation page,Account & Access,Low
+The core business application is down for the entire company This started today.,Software,Critical
+Urgent support needed: The customer support team cannot send or receive external emails This started today.,Email,High
+Urgent support needed: Critical network infrastructure is unavailable across the organization Please investigate.,Network,Critical
+I cannot send attachments larger than a few megabytes Please investigate.,Email,Medium
+I am experiencing this issue: The office internet connection is unstable this morning It is affecting my work.,Network,Medium
+My account permissions disappeared after a department transfer,Account & Access,Medium
+Urgent support needed: The email client is repeatedly asking me to sign in It is affecting my work.,Software,Medium
+Urgent support needed: The billing application is unavailable and the finance team cannot process invoices Please investigate.,Software,High
+I am experiencing this issue: The email application has an incorrect display setting This started today.,Email,Low
+The keyboard and mouse disconnect intermittently,Hardware,Medium
+Urgent support needed: The production system is unavailable and business operations are halted This started today.,Software,Critical
+Please update my account display name Please investigate.,Account & Access,Low
+I need access to an approved software tool Please investigate.,Software,Low
+Urgent support needed: All computers in the control room have lost power and operations are stopped It is affecting my work.,Hardware,Critical
+I am experiencing this issue: The email client is repeatedly asking me to sign in It is affecting my work.,Software,Medium
+The primary network outage has stopped business operations at every office It is affecting my work.,Network,Critical
+Please help: Important customer messages are bouncing back to senders,Email,High
+I am experiencing this issue: Please add me to the approved project mailing list Please investigate.,Account & Access,Low
+Please help: The finance team has lost access to the system needed for payment processing Please investigate.,Account & Access,High
+Please help: I need access to an approved software tool I have already restarted the device.,Software,Low
+I cannot access the shared team drive after a password change,Account & Access,Medium
+"Hello IT, The VPN connection is slightly slower than usual I have already restarted the device.",Network,Low
+"Hello IT, The entire support team cannot access the ticketing system Please investigate.",Account & Access,High
+The shared mailbox is not updating on my computer Please investigate.,Email,Medium
+"Hello IT, I cannot access the software required to complete today's customer orders Please investigate.",Software,High
+Please help: I cannot connect to the internal development server It is affecting my work.,Network,Medium
+Please help: Please add access to the team calendar Please investigate.,Account & Access,Low
+Please help: Remote employees cannot connect to the company VPN,Network,High
+The company email service is unavailable for multiple departments,Email,High
+Please help: The text editor occasionally freezes when opening a large file,Software,Low
+Urgent support needed: The primary network outage has stopped business operations at every office Please investigate.,Network,Critical
+The shared sales mailbox is inaccessible during business hours,Email,High
+Important customer messages are bouncing back to senders This started today.,Email,High
+Email delivery has stopped for the entire regional office,Email,High
+I am experiencing this issue: A guest device cannot connect to the office wireless network It is affecting my work.,Network,Low
+"Hello IT, The desktop computer overheats after a few minutes I have already restarted the device.",Hardware,Medium
+"Hello IT, The network printer takes a long time to appear This started today.",Network,Low
+I am experiencing this issue: One keyboard key is sticking while typing I have already restarted the device.,Hardware,Low
+Several users on this floor cannot access shared network folders,Network,Medium
+Please help: The VPN connection is slightly slower than usual I have already restarted the device.,Network,Low
+"Hello IT, All company mailboxes are unavailable during an active business incident It is affecting my work.",Email,Critical
+Please help: I cannot connect to the internal development server I have already restarted the device.,Network,Medium
+The email client is repeatedly asking me to sign in,Software,Medium
+Urgent support needed: The text editor occasionally freezes when opening a large file I have already restarted the device.,Software,Low
+Please help: A desktop application needs a minor configuration change,Software,Low
+"Hello IT, The main office printer used by the team has stopped working It is affecting my work.",Hardware,High
+The workstation keeps shutting down and I cannot complete my work Please investigate.,Hardware,High
+Please help: The production system is unavailable and business operations are halted Please investigate.,Software,Critical
+Urgent support needed: The core business application is down for the entire company It is affecting my work.,Software,Critical
+Please help: Multiple employees cannot sign in before the start of their shift It is affecting my work.,Account & Access,High
+The laptop screen flickers during normal use,Hardware,Medium
+I am experiencing this issue: Critical network infrastructure is unavailable across the organization Please investigate.,Network,Critical
+"Hello IT, All company mailboxes are unavailable during an active business incident",Email,Critical
+Please help: The shared sales mailbox is inaccessible during business hours I have already restarted the device.,Email,High
+Urgent support needed: A critical access failure has stopped operations across all departments Please investigate.,Account & Access,Critical
+Urgent support needed: The email search function is slower than usual This started today.,Email,Low
+Remote employees cannot connect to the company VPN It is affecting my work.,Network,High
+Please help me create an email signature,Email,Low
+The docking station does not detect the external monitor This started today.,Hardware,Medium
+I am experiencing this issue: The VPN disconnects whenever I join a video meeting I have already restarted the device.,Network,Medium
+The email application keeps going offline,Email,Medium
+Urgent support needed: The warehouse network failure is delaying dispatch operations,Network,High
+Please help: Remote employees cannot connect to the company VPN Please investigate.,Network,High
+The printer tray is making a clicking noise,Hardware,Low
+Urgent support needed: The email search function is slower than usual This started today.,Email,Low
+The primary network outage has stopped business operations at every office This started today.,Network,Critical
+I am experiencing this issue: One keyboard key is sticking while typing It is affecting my work.,Hardware,Low
+Please install the latest version of the PDF reader,Software,Low
+Calendar invitations are not appearing in my inbox,Email,Medium
+Urgent support needed: Multiple essential workstations have failed across the operations team This started today.,Hardware,Critical
+"Hello IT, The printer tray is making a clicking noise Please investigate.",Hardware,Low
+Urgent support needed: I need permission to view a shared project folder,Account & Access,Low
+Please install the latest version of the PDF reader,Software,Low
+"Hello IT, The warehouse network failure is delaying dispatch operations This started today.",Network,High
+I am experiencing this issue: One keyboard key is sticking while typing,Hardware,Low
+"Hello IT, The primary network outage has stopped business operations at every office",Network,Critical
+A critical access failure has stopped operations across all departments Please investigate.,Account & Access,Critical
+The office internet connection is unstable this morning,Network,Medium
+Please help: No employees can authenticate to essential company systems Please investigate.,Account & Access,Critical
+Please help: The company-wide network is down and all departments have lost connectivity This started today.,Network,Critical
+Urgent support needed: A software failure has stopped all order processing across the business I have already restarted the device.,Software,Critical
+A new employee cannot sign in to the company portal I have already restarted the device.,Account & Access,Medium
+I need permission to view a shared project folder It is affecting my work.,Account & Access,Low
+Please help: Please help me create an email signature I have already restarted the device.,Email,Low
+The administrator account is locked and urgent maintenance is blocked,Account & Access,High
+"Hello IT, My computer disconnects from the office network several times a day",Network,Medium
+Urgent support needed: The administrator account is locked and urgent maintenance is blocked This started today.,Account & Access,High
+Urgent support needed: The core business application is down for the entire company This started today.,Software,Critical
+Please add access to the team calendar,Account & Access,Low
+I cannot send attachments larger than a few megabytes,Email,Medium
+The primary network outage has stopped business operations at every office,Network,Critical
+Urgent support needed: The laptop screen flickers during normal use It is affecting my work.,Hardware,Medium
+The company email service is unavailable for multiple departments,Email,High
+I am experiencing this issue: Please update my account display name I have already restarted the device.,Account & Access,Low
+"Hello IT, The production system is unavailable and business operations are halted This started today.",Software,Critical
+I am experiencing this issue: The email application keeps going offline This started today.,Email,Medium
+The main office printer used by the team has stopped working,Hardware,High
+I cannot access the shared team drive after a password change Please investigate.,Account & Access,Medium
+Please help: Internet browsing is occasionally slow on my workstation It is affecting my work.,Network,Low
+One keyboard key is sticking while typing Please investigate.,Hardware,Low
+Please help: A desktop application needs a minor configuration change I have already restarted the device.,Software,Low
+I am experiencing this issue: The email client is repeatedly asking me to sign in This started today.,Software,Medium
+I am experiencing this issue: Please add an approved shared mailbox to my account This started today.,Email,Low
+The Wi-Fi signal is weak in one meeting room This started today.,Network,Low
+Urgent support needed: Several users on this floor cannot access shared network folders This started today.,Network,Medium
+The billing application is unavailable and the finance team cannot process invoices,Software,High
+Please help: A guest device cannot connect to the office wireless network This started today.,Network,Low
+All company mailboxes are unavailable during an active business incident,Email,Critical
+The production application crashes for every user in our department,Software,High
+Please add an approved shared mailbox to my account I have already restarted the device.,Email,Low
+"Hello IT, The business application loses unsaved work whenever it crashes",Software,High
+Urgent support needed: I cannot access the shared team drive after a password change It is affecting my work.,Account & Access,Medium
+The network outage is preventing the sales team from accessing customer records I have already restarted the device.,Network,High
+I am experiencing this issue: I cannot access the shared team drive after a password change I have already restarted the device.,Account & Access,Medium
+The spreadsheet application cannot open shared files Please investigate.,Software,Medium
+Please help: Please add me to the approved project mailing list This started today.,Account & Access,Low
+Urgent support needed: The printer tray is making a clicking noise,Hardware,Low
+"Hello IT, The production system is unavailable and business operations are halted Please investigate.",Software,Critical
+"Hello IT, The monitor is completely black and restarting did not help This started today.",Hardware,High
+The laptop screen flickers during normal use Please investigate.,Hardware,Medium
+I am experiencing this issue: My account permissions disappeared after a department transfer This started today.,Account & Access,Medium
+I need access to an approved software tool,Software,Low
+Urgent support needed: The production system is unavailable and business operations are halted This started today.,Software,Critical
+Please help: One keyboard key is sticking while typing Please investigate.,Hardware,Low
+Urgent support needed: Please add me to the approved project mailing list Please investigate.,Account & Access,Low
+I am experiencing this issue: Critical network infrastructure is unavailable across the organization Please investigate.,Network,Critical
+I am experiencing this issue: Important customer messages are bouncing back to senders It is affecting my work.,Email,High
+The network printer takes a long time to appear,Network,Low
+I am experiencing this issue: A mail server outage is preventing essential business communication I have already restarted the device.,Email,Critical
+"Hello IT, The spreadsheet application toolbar looks different after an update This started today.",Software,Low
+The text editor occasionally freezes when opening a large file,Software,Low
+Urgent support needed: The network printer takes a long time to appear It is affecting my work.,Network,Low
+I cannot access the software required to complete today's customer orders This started today.,Software,High
+Urgent support needed: All computers in the control room have lost power and operations are stopped It is affecting my work.,Hardware,Critical
+"Hello IT, The keyboard and mouse disconnect intermittently This started today.",Hardware,Medium
+The company email service is unavailable for multiple departments,Email,High
+No employees can authenticate to essential company systems It is affecting my work.,Account & Access,Critical
+"Hello IT, The organization-wide email service is down and critical communications have stopped It is affecting my work.",Email,Critical
+The printer tray is making a clicking noise,Hardware,Low
+Internet browsing is occasionally slow on my workstation,Network,Low
+The organization-wide email service is down and critical communications have stopped,Email,Critical
+Urgent support needed: Email delivery has stopped for the entire regional office I have already restarted the device.,Email,High
+Please help: The identity service is down and company-wide access is unavailable Please investigate.,Account & Access,Critical
+I am experiencing this issue: The laptop screen flickers during normal use,Hardware,Medium
+Please help: A mail server outage is preventing essential business communication Please investigate.,Email,Critical
+I am experiencing this issue: I need permission to view a shared project folder It is affecting my work.,Account & Access,Low
+Internet browsing is occasionally slow on my workstation Please investigate.,Network,Low
+Please help me create an email signature,Email,Low
+Please help: I cannot access the shared team drive after a password change I have already restarted the device.,Account & Access,Medium
+Please help: The VPN disconnects whenever I join a video meeting I have already restarted the device.,Network,Medium
+The email search function is slower than usual,Email,Low
+Urgent support needed: A critical access failure has stopped operations across all departments Please investigate.,Account & Access,Critical
+The laptop battery drains faster than usual,Hardware,Low
+Multiple essential workstations have failed across the operations team It is affecting my work.,Hardware,Critical
+The network printer takes a long time to appear Please investigate.,Network,Low
+The keyboard and mouse disconnect intermittently This started today.,Hardware,Medium
+Please help: The monitor is completely black and restarting did not help Please investigate.,Hardware,High
+Multiple essential workstations have failed across the operations team Please investigate.,Hardware,Critical
+The laptop charging port is damaged and the device cannot charge,Hardware,High
+Urgent support needed: The VPN connection is slightly slower than usual This started today.,Network,Low
+Urgent support needed: A mail server outage is preventing essential business communication,Email,Critical
+No employees can authenticate to essential company systems It is affecting my work.,Account & Access,Critical
+"Hello IT, I cannot send attachments larger than a few megabytes Please investigate.",Email,Medium
+The finance team has lost access to the system needed for payment processing Please investigate.,Account & Access,High
+Please update my account display name Please investigate.,Account & Access,Low
+Please help: Critical network infrastructure is unavailable across the organization Please investigate.,Network,Critical
+Urgent support needed: The wireless mouse scroll wheel is occasionally unresponsive It is affecting my work.,Hardware,Low
+I am experiencing this issue: I cannot access the shared team drive after a password change Please investigate.,Account & Access,Medium
+Please help: The shared sales mailbox is inaccessible during business hours,Email,High
+"Hello IT, The access management service is rejecting valid employee accounts It is affecting my work.",Account & Access,High
+Please help: The entire support team cannot access the ticketing system This started today.,Account & Access,High
+Please help: The server room hardware failure has taken critical business systems offline I have already restarted the device.,Hardware,Critical
+Urgent support needed: Please update my account display name This started today.,Account & Access,Low
+Critical network infrastructure is unavailable across the organization,Network,Critical
+Please help: Please add me to the approved project mailing list I have already restarted the device.,Account & Access,Low
+The docking station does not detect the external monitor It is affecting my work.,Hardware,Medium
+A new employee cannot sign in to the company portal Please investigate.,Account & Access,Medium
+Please help: Please update my account display name Please investigate.,Account & Access,Low
+Urgent support needed: I need access to an approved software tool Please investigate.,Software,Low
+I am experiencing this issue: A mail server outage is preventing essential business communication I have already restarted the device.,Email,Critical
+I am experiencing this issue: The Wi-Fi signal is weak in one meeting room This started today.,Network,Low
+"Hello IT, The main office printer used by the team has stopped working",Hardware,High
+Please help: I cannot send attachments larger than a few megabytes,Email,Medium
+Please help: The billing application is unavailable and the finance team cannot process invoices I have already restarted the device.,Software,High
+Several users on this floor cannot access shared network folders I have already restarted the device.,Network,Medium
+I cannot access the software required to complete today's customer orders,Software,High
+I am experiencing this issue: Internet browsing is occasionally slow on my workstation,Network,Low
+Please help: The text editor occasionally freezes when opening a large file Please investigate.,Software,Low
+The company-wide network is down and all departments have lost connectivity Please investigate.,Network,Critical
+I need access to an approved software tool I have already restarted the device.,Software,Low
+"Hello IT, I need permission to view a shared project folder",Account & Access,Low
+The office network is unavailable for an entire department,Network,High
+Several users on this floor cannot access shared network folders,Network,Medium
+I am experiencing this issue: The laptop battery drains faster than usual This started today.,Hardware,Low
+A software failure has stopped all order processing across the business,Software,Critical
+I am experiencing this issue: I need permission to view a shared project folder Please investigate.,Account & Access,Low
+Incoming emails are delayed by several minutes,Email,Medium
+I am experiencing this issue: The payroll application is failing during salary processing Please investigate.,Software,High
+"Hello IT, The spreadsheet application toolbar looks different after an update I have already restarted the device.",Software,Low
+"Hello IT, I cannot access the software required to complete today's customer orders I have already restarted the device.",Software,High
+A software failure has stopped all order processing across the business It is affecting my work.,Software,Critical
+I am experiencing this issue: The keyboard and mouse disconnect intermittently This started today.,Hardware,Medium
+Remote employees cannot connect to the company VPN,Network,High
+Urgent support needed: Email delivery has stopped for the entire regional office Please investigate.,Email,High
+Urgent support needed: I need access to an approved software tool Please investigate.,Software,Low
+I am experiencing this issue: The company portal is displaying an error after login Please investigate.,Software,Medium
+Urgent support needed: The keyboard and mouse disconnect intermittently Please investigate.,Hardware,Medium
+"Hello IT, Several users on this floor cannot access shared network folders It is affecting my work.",Network,Medium
+"Hello IT, The payroll application is failing during salary processing I have already restarted the device.",Software,High
+The monitor is completely black and restarting did not help Please investigate.,Hardware,High
+Urgent support needed: My account permissions disappeared after a department transfer,Account & Access,Medium
+Urgent support needed: All company mailboxes are unavailable during an active business incident It is affecting my work.,Email,Critical
+Please update my account display name It is affecting my work.,Account & Access,Low
+"Hello IT, My work laptop will not power on before an important deadline",Hardware,High
+I am experiencing this issue: A guest device cannot connect to the office wireless network Please investigate.,Network,Low
+I am experiencing this issue: I need help setting up an email folder rule This started today.,Email,Low
+Please help: The office printer repeatedly jams when printing This started today.,Hardware,Medium
+Please help: The company email service is unavailable for multiple departments I have already restarted the device.,Email,High
+Please help: I need access to an approved software tool Please investigate.,Software,Low
+I am experiencing this issue: The finance team has lost access to the system needed for payment processing I have already restarted the device.,Account & Access,High
+"Hello IT, Please add access to the team calendar This started today.",Account & Access,Low
+I am experiencing this issue: The entire support team cannot access the ticketing system I have already restarted the device.,Account & Access,High
+Please help: The software update failed and the application will not launch This started today.,Software,Medium
+Urgent support needed: I cannot connect to the internal development server I have already restarted the device.,Network,Medium
+Please help: The payroll application is failing during salary processing Please investigate.,Software,High
+"Hello IT, My account is locked after several unsuccessful login attempts Please investigate.",Account & Access,Medium
+I am experiencing this issue: All computers in the control room have lost power and operations are stopped,Hardware,Critical
+Please help: The laptop battery drains faster than usual Please investigate.,Hardware,Low
+"Hello IT, I cannot send attachments larger than a few megabytes This started today.",Email,Medium
+Urgent support needed: Multiple employees cannot sign in before the start of their shift I have already restarted the device.,Account & Access,High
+The core business application is down for the entire company,Software,Critical
+Please update my account display name Please investigate.,Account & Access,Low
+"Hello IT, The laptop battery drains faster than usual This started today.",Hardware,Low
+Urgent support needed: I cannot access the shared team drive after a password change This started today.,Account & Access,Medium
+My computer disconnects from the office network several times a day,Network,Medium
+The VPN connection is slightly slower than usual,Network,Low
+Urgent support needed: No employees can authenticate to essential company systems I have already restarted the device.,Account & Access,Critical
+Please help: The company-wide network is down and all departments have lost connectivity Please investigate.,Network,Critical
+Urgent support needed: The Wi-Fi signal is weak in one meeting room I have already restarted the device.,Network,Low
+The laptop charging port is damaged and the device cannot charge This started today.,Hardware,High
+I am experiencing this issue: A guest device cannot connect to the office wireless network Please investigate.,Network,Low
+I need permission to view a shared project folder Please investigate.,Account & Access,Low
+"Hello IT, I cannot access the shared team drive after a password change I have already restarted the device.",Account & Access,Medium
+All computers in the control room have lost power and operations are stopped,Hardware,Critical
+Please help: I need permission to view a shared project folder I have already restarted the device.,Account & Access,Low
+"Hello IT, The laptop battery drains faster than usual I have already restarted the device.",Hardware,Low
+Urgent support needed: I cannot send attachments larger than a few megabytes It is affecting my work.,Email,Medium
+I am experiencing this issue: I cannot access the shared team drive after a password change,Account & Access,Medium
+Urgent support needed: The shared sales mailbox is inaccessible during business hours It is affecting my work.,Email,High
+A desktop application needs a minor configuration change,Software,Low
+The shared sales mailbox is inaccessible during business hours Please investigate.,Email,High
+"Hello IT, A desktop application needs a minor configuration change This started today.",Software,Low
+I am experiencing this issue: I need permission to view a shared project folder Please investigate.,Account & Access,Low
+Urgent support needed: The printer tray is making a clicking noise This started today.,Hardware,Low
+I need permission to view a shared project folder,Account & Access,Low
+"Hello IT, My account is locked after several unsuccessful login attempts",Account & Access,Medium
+I am experiencing this issue: The administrator account is locked and urgent maintenance is blocked It is affecting my work.,Account & Access,High
+Urgent support needed: Important customer messages are bouncing back to senders This started today.,Email,High
+"Hello IT, The shared sales mailbox is inaccessible during business hours It is affecting my work.",Email,High
+Urgent support needed: The laptop charging port is damaged and the device cannot charge Please investigate.,Hardware,High
+"Hello IT, The network outage is preventing the sales team from accessing customer records",Network,High
+Please add me to the approved project mailing list,Account & Access,Low
+"Hello IT, The company-wide network is down and all departments have lost connectivity This started today.",Network,Critical
+"Hello IT, The VPN disconnects whenever I join a video meeting It is affecting my work.",Network,Medium
+Urgent support needed: Important customer messages are bouncing back to senders Please investigate.,Email,High
+The software update failed and the application will not launch,Software,Medium
+Please help: A software failure has stopped all order processing across the business,Software,Critical
+Please add access to the team calendar Please investigate.,Account & Access,Low
+The docking station does not detect the external monitor,Hardware,Medium
+The workstation keeps shutting down and I cannot complete my work I have already restarted the device.,Hardware,High
+I am experiencing this issue: The email application has an incorrect display setting,Email,Low
+I am experiencing this issue: The email client is repeatedly asking me to sign in It is affecting my work.,Software,Medium
+"Hello IT, The identity service is down and company-wide access is unavailable I have already restarted the device.",Account & Access,Critical
+The desktop computer overheats after a few minutes,Hardware,Medium
+The finance team has lost access to the system needed for payment processing,Account & Access,High
+The monitor is completely black and restarting did not help,Hardware,High
+Urgent support needed: The laptop battery drains faster than usual It is affecting my work.,Hardware,Low
+Please update my account display name,Account & Access,Low
+A mail server outage is preventing essential business communication,Email,Critical
+I am experiencing this issue: Multiple essential workstations have failed across the operations team I have already restarted the device.,Hardware,Critical
+Please help: The laptop screen flickers during normal use,Hardware,Medium
+Multiple employees cannot sign in before the start of their shift,Account & Access,High
+I need help setting up an email folder rule,Email,Low
+Please help: My account permissions disappeared after a department transfer Please investigate.,Account & Access,Medium
+One keyboard key is sticking while typing,Hardware,Low
+Please help: Multiple employees cannot sign in before the start of their shift Please investigate.,Account & Access,High
+The email application has an incorrect display setting,Email,Low
+Urgent support needed: A mail server outage is preventing essential business communication It is affecting my work.,Email,Critical
+Urgent support needed: The desktop computer overheats after a few minutes It is affecting my work.,Hardware,Medium
+Please help: Email delivery has stopped for the entire regional office Please investigate.,Email,High
+The VPN connection is slightly slower than usual This started today.,Network,Low
+Calendar invitations are not appearing in my inbox I have already restarted the device.,Email,Medium
+Urgent support needed: All computers in the control room have lost power and operations are stopped,Hardware,Critical
+Please help: I cannot access the software required to complete today's customer orders It is affecting my work.,Software,High
+"Hello IT, The billing application is unavailable and the finance team cannot process invoices It is affecting my work.",Software,High
+The production system is unavailable and business operations are halted,Software,Critical
+Urgent support needed: The laptop screen flickers during normal use Please investigate.,Hardware,Medium
+Critical network infrastructure is unavailable across the organization This started today.,Network,Critical
+Urgent support needed: The laptop charging port is damaged and the device cannot charge Please investigate.,Hardware,High
+The entire support team cannot access the ticketing system,Account & Access,High
+"Hello IT, The core business application is down for the entire company This started today.",Software,Critical
+I am experiencing this issue: The company portal is displaying an error after login I have already restarted the device.,Software,Medium
+The email application has an incorrect display setting It is affecting my work.,Email,Low
+The spreadsheet application cannot open shared files,Software,Medium
+My work laptop will not power on before an important deadline,Hardware,High
+Urgent support needed: The email client is repeatedly asking me to sign in It is affecting my work.,Software,Medium
+Please help: The entire support team cannot access the ticketing system,Account & Access,High
+Urgent support needed: Critical network infrastructure is unavailable across the organization,Network,Critical
+I am experiencing this issue: The network outage is preventing the sales team from accessing customer records This started today.,Network,High
+Urgent support needed: The accounting application crashes when I open a report This started today.,Software,Medium
+The network outage is preventing the sales team from accessing customer records,Network,High
+A desktop application needs a minor configuration change Please investigate.,Software,Low
+The email application keeps going offline It is affecting my work.,Email,Medium
+A new employee cannot sign in to the company portal,Account & Access,Medium
+I am experiencing this issue: The spreadsheet application cannot open shared files I have already restarted the device.,Software,Medium
+"Hello IT, The office network is unavailable for an entire department Please investigate.",Network,High
+Please help: The payroll application is failing during salary processing It is affecting my work.,Software,High
+The payroll application is failing during salary processing,Software,High
+The email client is repeatedly asking me to sign in Please investigate.,Software,Medium
+Urgent support needed: The spreadsheet application toolbar looks different after an update This started today.,Software,Low
+Urgent support needed: The identity service is down and company-wide access is unavailable This started today.,Account & Access,Critical
+"Hello IT, My work laptop will not power on before an important deadline",Hardware,High
+Urgent support needed: The office internet connection is unstable this morning Please investigate.,Network,Medium
+Please help: I cannot access the shared team drive after a password change It is affecting my work.,Account & Access,Medium
+The desktop computer overheats after a few minutes Please investigate.,Hardware,Medium
+I am experiencing this issue: I need access to a standard internal documentation page I have already restarted the device.,Account & Access,Low
+Please help: My account is locked after several unsuccessful login attempts Please investigate.,Account & Access,Medium
+"Hello IT, My computer disconnects from the office network several times a day This started today.",Network,Medium
+Urgent support needed: A desktop application needs a minor configuration change,Software,Low
+Urgent support needed: The workstation keeps shutting down and I cannot complete my work It is affecting my work.,Hardware,High
+"Hello IT, The organization-wide email service is down and critical communications have stopped This started today.",Email,Critical
+Please help: A software failure has stopped all order processing across the business It is affecting my work.,Software,Critical
+The server room hardware failure has taken critical business systems offline,Hardware,Critical
+Urgent support needed: My computer disconnects from the office network several times a day,Network,Medium
+The core business application is down for the entire company,Software,Critical
+Urgent support needed: The email client is repeatedly asking me to sign in It is affecting my work.,Software,Medium
+Urgent support needed: The shared sales mailbox is inaccessible during business hours It is affecting my work.,Email,High
+My account is locked after several unsuccessful login attempts This started today.,Account & Access,Medium
+The connection to the database server has stopped for multiple users,Network,High
+Urgent support needed: The production system is unavailable and business operations are halted This started today.,Software,Critical
+Urgent support needed: The entire support team cannot access the ticketing system It is affecting my work.,Account & Access,High
+Urgent support needed: Internet browsing is occasionally slow on my workstation Please investigate.,Network,Low
+The shared mailbox is not updating on my computer,Email,Medium
+I am experiencing this issue: The spreadsheet application toolbar looks different after an update It is affecting my work.,Software,Low
+"Hello IT, I need permission to view a shared project folder This started today.",Account & Access,Low
+The access management service is rejecting valid employee accounts I have already restarted the device.,Account & Access,High
+The production system is unavailable and business operations are halted,Software,Critical
+Please help: Please add an approved shared mailbox to my account I have already restarted the device.,Email,Low
+"Hello IT, All company mailboxes are unavailable during an active business incident This started today.",Email,Critical
+"Hello IT, The workstation keeps shutting down and I cannot complete my work This started today.",Hardware,High
+The company portal is displaying an error after login This started today.,Software,Medium
+Please add an approved shared mailbox to my account This started today.,Email,Low
+Urgent support needed: The spreadsheet application cannot open shared files It is affecting my work.,Software,Medium
+Internet browsing is occasionally slow on my workstation,Network,Low
+No employees can authenticate to essential company systems,Account & Access,Critical
+I am experiencing this issue: My account is locked after several unsuccessful login attempts Please investigate.,Account & Access,Medium
+I am experiencing this issue: The printer tray is making a clicking noise,Hardware,Low
+Please help: The company-wide network is down and all departments have lost connectivity,Network,Critical
+The warehouse network failure is delaying dispatch operations,Network,High
+Please help: A mail server outage is preventing essential business communication,Email,Critical
+"Hello IT, The server room hardware failure has taken critical business systems offline I have already restarted the device.",Hardware,Critical
+Please help: The docking station does not detect the external monitor,Hardware,Medium
+The spreadsheet application toolbar looks different after an update,Software,Low
+The accounting application crashes when I open a report,Software,Medium
+A critical access failure has stopped operations across all departments,Account & Access,Critical
+My account is locked after several unsuccessful login attempts,Account & Access,Medium
+"Hello IT, The identity service is down and company-wide access is unavailable It is affecting my work.",Account & Access,Critical
+Urgent support needed: The access management service is rejecting valid employee accounts I have already restarted the device.,Account & Access,High
+"Hello IT, All computers in the control room have lost power and operations are stopped This started today.",Hardware,Critical
+I am experiencing this issue: The email application has an incorrect display setting Please investigate.,Email,Low
+I am experiencing this issue: Remote employees cannot connect to the company VPN This started today.,Network,High
+I am experiencing this issue: The company-wide network is down and all departments have lost connectivity It is affecting my work.,Network,Critical
+Urgent support needed: A mail server outage is preventing essential business communication,Email,Critical
+I am experiencing this issue: The office internet connection is unstable this morning I have already restarted the device.,Network,Medium
+The business application loses unsaved work whenever it crashes,Software,High
+Please help: Multiple employees cannot sign in before the start of their shift Please investigate.,Account & Access,High
+Please help: The office network is unavailable for an entire department This started today.,Network,High
+I am experiencing this issue: The monitor stand is loose and needs adjustment This started today.,Hardware,Low
+Please help: Please add me to the approved project mailing list,Account & Access,Low
+My account is locked after several unsuccessful login attempts,Account & Access,Medium
+Urgent support needed: The docking station does not detect the external monitor I have already restarted the device.,Hardware,Medium
+"Hello IT, The billing application is unavailable and the finance team cannot process invoices Please investigate.",Software,High
+I am experiencing this issue: The VPN disconnects whenever I join a video meeting I have already restarted the device.,Network,Medium
+I cannot send attachments larger than a few megabytes This started today.,Email,Medium
+The workstation keeps shutting down and I cannot complete my work,Hardware,High
+Please help: I need permission to view a shared project folder It is affecting my work.,Account & Access,Low
+The production application crashes for every user in our department It is affecting my work.,Software,High
+Urgent support needed: I cannot access the software required to complete today's customer orders I have already restarted the device.,Software,High

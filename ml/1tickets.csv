@@ -1,0 +1,17 @@
+description,category,priority
+wifi is not working,Network,High
+internet connection is slow,Network,Medium
+cannot connect to office wifi,Network,High
+router is not working,Network,Critical
+laptop screen is broken,Hardware,High
+keyboard is not working,Hardware,Medium
+mouse stopped working,Hardware,Low
+computer is overheating,Hardware,Critical
+cannot install software,Software,Medium
+application keeps crashing,Software,High
+python software is not opening,Software,Medium
+windows application has an error,Software,High
+forgot my password,Access,Low
+cannot login to my account,Access,High
+please reset my password,Access,Low
+account is locked,Access,Critical
